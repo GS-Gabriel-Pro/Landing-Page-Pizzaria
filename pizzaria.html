@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Express - O Melhor Delivery</title>
+    <style>
+        /* Estilos Globais */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #fff9f5; color: #333; line-height: 1.6; }
+        
+        /* Cores Principais */
+        :root {
+            --cor-primaria: #e74c3c; /* Vermelho Pizza */
+            --cor-secundaria: #f39c12; /* Laranja Queijo */
+            --cor-texto-escuro: #2c3e50;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            /* Imagem de fundo de uma pizza deliciosa */
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1470&auto=format&fit=crop') center/cover;
+            min-height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 15px; font-weight: 900; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero h1 span { color: var(--cor-secundaria); }
+        .hero p { font-size: 1.3rem; max-width: 600px; margin-bottom: 35px; color: #f1f1f1; }
+
+        /* Botão de Alta Conversão (WhatsApp) */
+        .btn-cta {
+            background-color: #25D366; /* Verde WhatsApp */
+            color: white;
+            text-decoration: none;
+            padding: 18px 40px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+            box-shadow: 0 6px 15px rgba(37, 211, 102, 0.4);
+            display: inline-block;
+        }
+        .btn-cta:hover {
+            background-color: #1ebd5a;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(37, 211, 102, 0.6);
+        }
+
+        /* Seção de Destaques */
+        .destaques {
+            padding: 70px 20px;
+            text-align: center;
+            background-color: white;
+        }
+        .destaques h2 { font-size: 2.2rem; margin-bottom: 50px; color: var(--cor-texto-escuro); }
+        .grid-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: #fff9f5;
+            padding: 40px 30px;
+            border-radius: 15px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--cor-primaria);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { margin-bottom: 15px; font-size: 1.4rem; color: var(--cor-primaria); }
+        .card p { color: #666; }
+        
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: var(--cor-texto-escuro);
+            font-size: 1rem;
+            color: #ecf0f1;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>A Melhor Pizza de Aracaju<br><span>Direto na sua casa.</span></h1>
+        <p>Massa artesanal, ingredientes selecionados e entrega super rápida. Bateu a fome? Peça agora e receba quentinha.</p>
+        <a href="#" class="btn-cta">🍕 Fazer Pedido no WhatsApp</a>
+    </section>
+
+    <section class="destaques">
+        <h2>Por que escolher a nossa Pizza?</h2>
+        <div class="grid-cards">
+            <div class="card">
+                <h3>🔥 Forno a Lenha</h3>
+                <p>Nossas pizzas são assadas de forma tradicional, garantindo aquela borda crocante e sabor inconfundível.</p>
+            </div>
+            <div class="card">
+                <h3>🛵 Entrega Flash</h3>
+                <p>Nosso sistema de delivery otimizado garante que sua pizza chegue rápida e com o queijo derretendo.</p>
+            </div>
+            <div class="card">
+                <h3>📱 Pedido Fácil</h3>
+                <p>Sem apps complicados. Você acessa nosso cardápio digital e faz o pedido pelo WhatsApp em 1 minuto.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Desenvolvido GS Gabriel Soluções - Especialista em Sites para Delivery</p>
+    </footer>
+
+</body>
+</html>
